@@ -7,7 +7,7 @@ This repository contains a beginner R and `ggplot2` visualization of antimicrobi
 - **Data Plotted:** Summary percentages from Table 2 of the study (Kirby-Bauer disk diffusion on Mueller-Hinton agar, interpreted per CLSI 2025) across five antibiotics: Aztreonam (ATM), Ciprofloxacin (CIP), Gentamicin (CN), Levofloxacin (LEV), and Meropenem (MEM).
 
 ## Key Takeaway from the Chart
-Antibiotic Susceptibility Chart](ast_profile.png)
+![Antibiotic Susceptibility Chart](ast_profile.png)
 - Sensitivity was highest for Ciprofloxacin (100%) and Levofloxacin (100%), followed by Meropenem (95% sensitive, 5% intermediate) and Gentamicin (80% sensitive, 20% intermediate).
 - Aztreonam showed 45% sensitive and 55% intermediate isolates, with 0% outright resistance recorded across all five tested antibiotics.
 
