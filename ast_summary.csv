@@ -1,0 +1,6 @@
+antibiotic,full_name,sensitive_pct,intermediate_pct,resistant_pct
+ATM,Aztreonam,45,55,0
+CIP,Ciprofloxacin,100,0,0
+CN,Gentamicin,80,20,0
+LEV,Levofloxacin,100,0,0
+MEM,Meropenem,95,5,0
